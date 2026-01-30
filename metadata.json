@@ -1,0 +1,7 @@
+{
+  "name": "ExamGrade Pro",
+  "description": "Professional exam grading platform with barcode scanning and advanced export capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
